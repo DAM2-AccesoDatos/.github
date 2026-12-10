@@ -35,7 +35,7 @@ Este espacio en **GitHub** está pensado para los alumnos y el profesor del cicl
 -->
 - **RA3 (ORM)**
 
-  - [Hibernate JPA 0](https://github.com/DAM2-AccesoDatos/ra3-orm-clase-2627)
+  - [Hibernate JPA intro](https://github.com/DAM2-AccesoDatos/ra3-orm-clase-2627)
 <!--
   - [Hibernate JPA 1](https://github.com/DAM2-AccesoDatos/ra3-orm-hibernate1)
   - [Hibernate JPA 1 (avanzado)](https://github.com/DAM2-AccesoDatos/ra3-orm-hibernate1-avanzado) con separación de responsabilidades
